@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280" role="img" aria-label="Farm fields illustration">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#b7e4c7"/>
+      <stop offset="100%" style="stop-color:#d8f3dc"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#52b788"/>
+      <stop offset="100%" style="stop-color:#2d6a4f"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="280" fill="url(#sky)"/>
+  <ellipse cx="320" cy="55" rx="28" ry="26" fill="#ffe066" opacity="0.95"/>
+  <path d="M0 180 Q100 140 200 165 T400 175 L400 280 L0 280 Z" fill="url(#field)" opacity="0.9"/>
+  <path d="M0 200 Q120 175 220 195 T400 200 L400 280 L0 280 Z" fill="#40916c" opacity="0.85"/>
+  <path d="M0 225 Q140 210 240 225 T400 230 L400 280 L0 280 Z" fill="#1b4332" opacity="0.75"/>
+  <g fill="#2d6a4f">
+    <ellipse cx="80" cy="168" rx="4" ry="10"/>
+    <ellipse cx="92" cy="162" rx="4" ry="12"/>
+    <ellipse cx="104" cy="168" rx="4" ry="10"/>
+  </g>
+  <g fill="#2d6a4f" transform="translate(260,155)">
+    <ellipse cx="0" cy="0" rx="4" ry="10"/>
+    <ellipse cx="12" cy="-6" rx="4" ry="12"/>
+    <ellipse cx="24" cy="0" rx="4" ry="10"/>
+  </g>
+  <rect x="175" y="115" width="50" height="35" rx="4" fill="#8d5524" opacity="0.9"/>
+  <polygon points="175,115 200,85 225,115" fill="#6a4a2a"/>
+  <rect x="196" y="128" width="8" height="22" fill="#4a3520"/>
+</svg>

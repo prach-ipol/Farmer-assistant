@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Farmer login — Smart Crop Advisor</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body class="page-user-auth">
+  <main class="user-auth-wrap">
+    <div class="card user-auth-card">
+      <h1>Farmer login</h1>
+      <p class="hint">Sign in to enter your field readings and get a crop recommendation.</p>
+      {% if error %}
+      <p class="error" role="alert">{{ error }}</p>
+      {% endif %}
+      <form method="post" class="user-auth-form">
+        <input type="hidden" name="next" value="{{ next_url }}" />
+        <input type="hidden" name="anchor" value="{{ anchor }}" />
+        <label>Username
+          <input name="username" type="text" autocomplete="username" required autofocus />
+        </label>
+        <label>Password
+          <input name="password" type="password" autocomplete="current-password" required />
+        </label>
+        <button type="submit" class="btn primary full-width">Log in</button>
+      </form>
+      <p class="user-auth-switch">
+        New to Smart Crop Advisor?
+        <a href="{{ url_for('user_register') }}{% if next_url or anchor %}?{% endif %}{% if next_url %}next={{ next_url|urlencode }}{% endif %}{% if next_url and anchor %}&{% endif %}{% if anchor %}anchor={{ anchor|urlencode }}{% endif %}">Create an account</a>
+      </p>
+      <p class="user-auth-back"><a href="{{ url_for('index') }}">← Back to home</a></p>
+    </div>
+  </main>
+</body>
+</html>

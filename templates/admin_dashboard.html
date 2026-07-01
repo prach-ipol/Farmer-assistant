@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin — Dataset overview</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+</head>
+<body class="page-admin">
+  <header class="admin-bar">
+    <div class="admin-bar-inner">
+      <h1 class="admin-title">Dataset overview</h1>
+      <div class="admin-bar-actions">
+        <a href="{{ url_for('index') }}" class="btn ghost btn-small">User panel</a>
+        <form method="post" action="{{ url_for('admin_logout') }}" class="inline-form">
+          <button type="submit" class="btn ghost btn-small">Log out</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap wrap-admin">
+    <section class="card" id="dashboard">
+      <h2>Training data summary</h2>
+      <p class="hint">
+        <strong id="row-count">—</strong> records · selected model:
+        <strong id="algo-chip">—</strong>
+      </p>
+      <div class="stats-grid" id="stat-cards"></div>
+      <div class="charts">
+        <div class="chart-box">
+          <h3>Crops in dataset</h3>
+          <canvas id="chartCrops" height="120"></canvas>
+        </div>
+        <div class="chart-box">
+          <h3>Model comparison (accuracy)</h3>
+          <canvas id="chartModels" height="120"></canvas>
+        </div>
+        <div class="chart-box wide">
+          <h3>Typical ranges (min–mean–max)</h3>
+          <canvas id="chartRanges" height="140"></canvas>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>&copy; 2026 Prachi Pol — Contact: <a href="tel:+919175371207">9175371207</a> Email: <a href="mailto:prachipol1207@gmail.com">prachipol1207@gmail.com</a></p>
+  </footer>
+
+  <script>
+    window.__INITIAL_META__ = {{ meta | tojson }};
+  </script>
+  <script src="{{ url_for('static', filename='js/admin.js') }}" defer></script>
+</body>
+</html>
